@@ -1,0 +1,205 @@
+{
+  "header": {
+    "projects": "Projects",
+    "removeSkyStar": "Remove starry sky",
+    "showSkyStar": "Show starry sky"
+  },
+  "sidebar": {
+    "Home page": "Home page",
+    "Games": "Games",
+    "Projects": "Projects",
+    "Tools": "Tools",
+    "About me": "About me",
+    "version": "Version",
+    "createdBy": "Created by"
+  },
+  "changelog": {
+    "button": "Changelog",
+    "title": "Changelog",
+    "description": "List of all updates and releases of the project",
+    "releases": {
+      "0": {
+        "title": "Portfolio website release",
+        "changes": {
+          "0": "Portfolio website release"
+        }
+      }
+    }
+  },
+  "technologyCard": {
+    "reactDescription": "is a library for creating user interfaces",
+    "javascriptDescription": "is a programming language for web development",
+    "typescriptDescription": "is a typed superset of JavaScript",
+    "htmlDescription": "is a markup language for creating web pages",
+    "cssDescription": "is a language for styling web pages",
+    "scssDescription": "is a CSS preprocessor with extended functionality",
+    "gitDescription": "is a version control system for tracking changes",
+    "tailwindcssDescription": "is a utility-first CSS framework",
+    "nextjsDescription": "is a React framework for production applications",
+    "zustandDescription": "is a lightweight library for managing state",
+    "viteDescription": "is a build tool for modern web applications",
+    "reduxDescription": "is a state management library for JavaScript applications"
+  },
+  "home": {
+    "title": "Hello, my name is Vladimir. I'm a full-stack developer",
+    "subtitle": "I create modern, responsive web applications with attention to detail and user experience",
+    "technologiesTitle": "Technologies I use:",
+    "technologiesDescription": "Click on any card to learn more",
+    "aboutProjectTitle": "About the project",
+    "aboutProjectDescription": "My portfolio is an interactive space where various tools, features and animations are collected. Here you can get acquainted with technologies I master, as well as see experiments with tools, algorithms and animations created by me. There are both fun and completely useless features - just for fun :D",
+    "stats": {
+      "projects": {
+        "label": "Projects"
+      },
+      "technologies": {
+        "label": "Technologies"
+      },
+      "experience": {
+        "label": "Years of experience"
+      },
+      "repositories": {
+        "label": "Repositories"
+      }
+    },
+    "cta": {
+      "title": "What's next?",
+      "description": "Explore my projects, get in touch, or check out the code on GitHub",
+      "projects": {
+        "label": "My Projects"
+      },
+      "contact": {
+        "label": "Contact"
+      },
+      "github": {
+        "label": "GitHub"
+      }
+    }
+  },
+  "projects": {
+    "title": "My projects",
+    "projectCount": "projects",
+    "foundProjects": "found projects",
+    "filters": {
+      "search": "Search projects...",
+      "filters": "Filters",
+      "found": "found",
+      "technologies": "Technologies",
+      "selected": "Selected"
+    }
+  },
+  "modalSoon": {
+    "title": "Soon",
+    "description": "This section is under development. New tools and utilities will appear here soon."
+  },
+
+  "timeline": {
+    "title": "My way",
+    "projectGallery": {
+      "openProject": "Open project",
+      "frozen": "Frozen",
+      "code": "Code"
+    },
+    "timelineData": {
+      "1": {
+        "date": "October 10, 2022",
+        "title": "Start",
+        "description": [
+          "The starting point. The day when I entered the world of programming.",
+          "The future seemed dark and uncertain then, and my padding-left: 900px; already seemed to me a sign of real \"professionalism\"."
+        ]
+      },
+      "2": {
+        "date": "October 6, 2023 - November 11, 2023",
+        "title": "First fully implemented landing",
+        "description": [
+          "After not the most active period in development, I still managed to take on the first serious project.",
+          "The mentoring of the Team Lead played a big role: he helped build the right learning vector and outlined a clear roadmap.",
+          "This stage became a noticeable breakthrough in my development as a developer.",
+          "However, the period of intensive growth turned out to be short - I was called to another \"frontend\". The military one."
+        ]
+      },
+      "3": {
+        "date": "November 14, 2024",
+        "title": "Return and new start",
+        "description": [
+          "After completing tasks on the military \"frontend\". Returning, I focused on improving my developer skills. The motivation was extremely clear - to find my first job in IT.",
+          "Refreshing my knowledge a bit, having laid out a random page from the internet and closing the stage with layout, I moved on to the JavaScript base.",
+          "And, like in that meme about beginners sweeping products off the shelves, where instead of products - calculators, I also started with it. Yes, a calculator. Probably, this is the base..."
+        ]
+      },
+      "4": {
+        "date": "January 26, 2025",
+        "title": "Start of mastering React",
+        "description": [
+          "After learning how much easier it is to assemble counters compared to native JavaScript, I was genuinely surprised.",
+          "Of course, I started using React not quite for its intended purpose.",
+          "I (like using a bazooka against sparrows) started making NOT a powerful online store, NOT creating complex interfaces, as befits React, but... Just laying out a page...",
+          "However, the main goal was to understand the React ecosystem and its capabilities at a basic level."
+        ]
+      },
+      "5": {
+        "date": "February 14, 2025",
+        "title": "TODO-LIST: first Fullstack project",
+        "description": [
+          "After touching React. I resolutely set myself up for a Fullstack project.",
+          "This is an MPA. There is a database and authorization (though from 1979). The project was aimed at training REST API + CRUD.",
+          "The most popular project among beginners - be like."
+        ]
+      },
+      "6": {
+        "date": "March 1, 2025",
+        "title": "TODO-LIST on React",
+        "description": [
+          "To evaluate the difference in convenience and development speed compared to vanilla JS, I decided to make a brother of the older one...",
+          "TODO-LIST on React! And it turned out really fast! But not because React is cool, but because I already had the backend code and database."
+        ]
+      },
+      "7": {
+        "date": "March 20, 2025",
+        "title": "iRobot landing: SCSS and custom sliders",
+        "description": [
+          "No! This is not a TODO List on TypeScript, as you might think... Here, I decided to work with the SCSS preprocessor and dive back into vanilla JS.",
+          "This time, a landing page. Which I considered insufficient in my GitHub profile.",
+          "This landing is complicated by custom, reusable sliders, without any libraries."
+        ]
+      },
+      "8": {
+        "date": "May 17, 2025",
+        "title": "Team project: explosive growth",
+        "description": [
+          "The day when growth went on an exponential trajectory. But not everything at once. At first, it was another pet-project.",
+          "Approximately in the middle of May, I had the idea to assemble a team of developers and a designer to implement the project. The main goal was to simulate team experience, which is extremely important in the IT sphere.",
+          "Spending a lot of time creating detailed project documentation and various links for invitations, I started sharing them on popular forums, under YouTube videos, in telegram communities.",
+          "When the team was assembled and work started, it became clear that things were not going quite smoothly. Our modest experience did not allow us to move forward, and the future of the project was shrouded in fog. The idea slowly faded along with motivation.",
+          "Suddenly, two people got in touch, their difference was that they were not beginners. These were two confident fullstack-middle developers. Despite their work - they came for the idea.",
+          "And here, perhaps, this is the moment I mentioned at the beginning: significant growth in architecture, new knowledge and a broader view of the entire development infrastructure.",
+          "Throughout development, developers of various specialties came to us - from database balancers to Tech Leads. A significant part of the time was spent on normalizing processes, so we didn't succeed in development, and the project had to be frozen due to the need to find a job."
+        ]
+      },
+      "9": {
+        "date": "June 27, 2025",
+        "title": "First commercial projects: Telegram mini apps",
+        "description": [
+          "To my luck, literally right after freezing FilmHub, I was invited to develop two Telegram applications: Tonex farm and Casper garant.",
+          "This was my first participation in the development of external applications on order.",
+          "I didn't feel any particular tension. Even in parallel, I was preparing to search for a permanent job..."
+        ]
+      },
+      "10": {
+        "date": "July 16, 2025",
+        "title": "Searching for a job and first working day in Plan9.tech",
+        "description": [
+          "Having prepared my resume, I took on the most difficult task - searching for a job.",
+          "Comments under every new video \"How to write a resume\" or \"How to find a job?\" made me associate the search with something impossible...",
+          "Negativity towards the market was everywhere, in chats, on forums, under every video in the comments. In general, this is justified...",
+          "But I still managed to find a job not in hardcore 7 months, not in a year and not in 1.5, but, relatively quickly - in 3 months including preparation.",
+          "During this time, I came across both scammers who offered \"pay 200,000 and become a middle\", and strange companies where they demanded money from you to get a job.",
+          "But the goal remained real.",
+          "On September 29, 2025, I went to my first working day in an IT company - Plan9.tech.",
+          "So, from \"padding-left: 900px;\" to: \"how to center a div?\""
+        ]
+      }
+    }
+
+  }
+}
