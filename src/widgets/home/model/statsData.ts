@@ -24,7 +24,7 @@ export const STATS_DATA: IStatsData[] = [
     icon: Award,
     keyId: "experience",
     color: "from-orange-500 to-red-500",
-    value: "3+",
+    value: "5+",
   },
   {
     icon: Zap,
