@@ -15,6 +15,7 @@ import {
   TreeSeptember,
   BuyerImage,
   HabitTrackerImage,
+  MossarioImage
 } from "@/shared/images/projects";
 import { StaticImageData } from "next/image";
 
@@ -28,6 +29,26 @@ export interface IProject {
 }
 
 export const PROJECTS_DATA: IProject[] = [
+  {
+    id: 1,
+    stack: [
+      "React",
+      "TailwindCSS",
+      "TypeScript",
+      "RTK query",
+      "ShadCN UI",
+      "Axios",
+      "SEO",
+      "Next.js",
+      "Animation",
+      "Ю-Касса",
+      "СДЭК",
+    ],
+    projectName: "MOSSARI",
+    projectImage: MossarioImage,
+    projectUrl: "https://mossariofficial.com/",
+    codeLink: "NDA",
+  },
   {
     id: 1,
     stack: [

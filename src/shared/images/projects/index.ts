@@ -21,3 +21,4 @@ export { default as EnglishLearningBotImage } from "./learning-preview.jpg";
 export { default as TreeSeptember } from "./september-preview.jpg";
 export { default as BuyerImage } from "./buyer-preview.jpg";
 export { default as HabitTrackerImage } from "./habit-preview.jpg";
+export { default as MossarioImage } from "./mossario-preview.jpg";
